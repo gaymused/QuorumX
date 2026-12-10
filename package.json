@@ -55,14 +55,14 @@
     "lighthouse": "^13.5.0",
     "ts-jest": "^29.4.14",
     "typescript": "^5.5.0",
-    "wrangler": "^4.148.0"
+    "wrangler": "^4.172.1"
   },
   "dependencies": {
     "genlayer-js": "1.1.8",
     "markdown-it": "14.3.2",
     "pg": "^8.16.3",
     "three": "0.186.1",
-    "viem": "^2.56.9"
+    "viem": "^2.58.10"
   },
   "overrides": {
     "handlebars": "4.7.10",
